@@ -2,6 +2,8 @@
 
 🚀 Passionate about **Competitive Programming, Backend Development, and Open Source**. I love solving problems, building scalable applications, and sharing knowledge through <a href="https://www.youtube.com/@algoaspire/" target="_blank">**AlgoAspire**</a>, my educational initiative. My vision is to make high-quality programming education accessible to everyone for free. Currently, I'm working on Developing **[AlgoAspire-Web](https://algoaspire-academy.vercel.app/), 100% Free E-learning platform (Beyond Learning!)**.
 
+💼 Since May 2025, I’ve been working at **ZeuZ** as a **Software Engineer**.
+
 ---
 
 ### 🌐 **Important Links:**
